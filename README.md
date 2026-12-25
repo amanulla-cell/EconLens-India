@@ -82,7 +82,7 @@ Public Policy and Computational Economics.
 Making economics simpler, accessible and practical.
 ## 📈 Inflation Analysis — India (2023)
 
-![India Inflation Chart](india-inflation-2023.png)
+![India Inflation Chart](file_00000000fc5892089bc58cd7ca166b5d.png)
 
 ### Key Findings
 
