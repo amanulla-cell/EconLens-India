@@ -80,3 +80,24 @@ Public Policy and Computational Economics.
 ---
 
 Making economics simpler, accessible and practical.
+## 📈 Inflation Analysis — India (2023)
+
+![India Inflation Chart](india-inflation-2023.png)
+
+### Key Findings
+
+- Average monthly inflation: 5.66%
+- Highest inflation: July (7.44%)
+- Lowest inflation: May (4.31%)
+- Inflation increased by 3.13 percentage
+  points between May and July.
+
+### Economic Interpretation
+
+Inflation fluctuated considerably during 2023.
+The sharp increase between May and July
+highlights the importance of monitoring
+price stability and household purchasing power.
+
+**Source:** Ministry of Statistics and Programme
+Implementation, Government of India.
